@@ -3,7 +3,7 @@
 # Project: devops-terraform-aws-infra
 # Author:  Srikanth Nannapaneni (sridevops3551)
 # Stack:   VPC → Security Groups → S3 → RDS → ECS Fargate
-# Region:  ap-southeast-2 (Sydney)
+# Region:  us-east-1 (N. Virginia)
 # ============================================================
 
 terraform {
@@ -19,7 +19,7 @@ terraform {
   backend "s3" {
     bucket         = "devops-terraform-state-sridevops3551"
     key            = "infra/terraform.tfstate"
-    region         = "ap-southeast-2"
+    region         = "us-east-1"
     encrypt        = true
     dynamodb_table = "terraform-state-lock"
   }

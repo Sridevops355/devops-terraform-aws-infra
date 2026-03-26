@@ -1,9 +1,9 @@
 environment = "production"
-aws_region  = "ap-southeast-2"
+aws_region  = "us-east-1"
 app_name    = "devops-demo"
 
 vpc_cidr             = "10.1.0.0/16"
-availability_zones   = ["ap-southeast-2a", "ap-southeast-2b", "ap-southeast-2c"]
+availability_zones   = ["us-east-1a", "us-east-1b", "us-east-1c"]
 public_subnet_cidrs  = ["10.1.1.0/24", "10.1.2.0/24", "10.1.3.0/24"]
 private_subnet_cidrs = ["10.1.10.0/24", "10.1.11.0/24", "10.1.12.0/24"]
 

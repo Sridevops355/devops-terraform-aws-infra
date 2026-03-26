@@ -30,10 +30,16 @@ resource "aws_s3_bucket_public_access_block" "main" {
 
 resource "aws_s3_bucket_lifecycle_configuration" "main" {
   bucket = aws_s3_bucket.main.id
+
   rule {
     id     = "cleanup-old-versions"
     status = "Enabled"
-    noncurrent_version_expiration { noncurrent_days = 30 }
+
+    filter {}
+
+    noncurrent_version_expiration {
+      noncurrent_days = 30
+    }
   }
 }
 
